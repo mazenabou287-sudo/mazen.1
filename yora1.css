@@ -1,0 +1,60 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 30px;
+    height:auto;
+}
+
+.box {
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    width: 400px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    
+    align-items: center;
+    margin: 100px auto;
+}
+.yora-image{
+    width: 200px;      /* بتحدد عرض الصورة */
+    max-height: 300px;   /* بتحدد أقصى طول للصورة عشان متبوظش حجم البوكس */
+    object-fit: cover;   /* بتخلي الصورة تتصغر من غير ما تتفص أو شكلها يبوظ */
+    border-radius: 15px; /* بتخلي حواف الصورة دائرية تليق على البوكس */
+    margin: 15px auto;   /* بتسيب مسافة من فوق وتحت وتخلي الصورة في النص بالظبط */
+    display: block;      /* عشان خاصية السنترة (auto) تظبط معاها */
+}
+.buttons{
+    text-align: center;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: space-around;
+
+  
+}
+.buttons a{
+    text-decoration: none;
+    color: black;
+
+    background-color:white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    border-radius: 30px;
+}   
+.buttons a:hover{
+    background-color: #ff1493;
+}
